@@ -1021,3 +1021,16 @@ a {
     margin-bottom: 6px;
   }
 }
+/* Promoção: cartão único do mês grátis, centralizado e em destaque */
+.plans--single {
+  grid-template-columns: minmax(0, 420px);
+  justify-content: center;
+}
+.plans--single .plan {
+  align-items: center;
+  text-align: center;
+}
+.plans--single .plan__badge {
+  left: 50%;
+  transform: translateX(-50%);
+}
