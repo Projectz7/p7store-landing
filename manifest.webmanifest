@@ -2,7 +2,7 @@
   "name": "P7Store",
   "short_name": "P7Store",
   "description": "Loja de apps empresariais com uma única assinatura.",
-  "start_url": "https://p7store.vercel.app/",
+  "start_url": "https://p7store.vercel.app/auth",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
